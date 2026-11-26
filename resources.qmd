@@ -1,0 +1,26 @@
+---
+title: "Resources"
+description: "Software, data, and collections from the Li Lab."
+---
+
+## Software
+
+::: {.todo}
+DRAFT: link lab code repositories here once public (GitHub organization).
+:::
+
+## Data
+
+Genome assemblies and sequencing data from our papers are deposited at NCBI; accession numbers are listed in each publication.
+
+## Herbarium
+
+The Miami University herbarium holds specimens of the regional flora and is open to researchers, students, and the public by appointment.
+
+::: {.todo}
+DRAFT: add herbarium details: number of specimens, digitized collection link (e.g., SERNEC portal), visiting hours, and loan policy.
+:::
+
+## Previous work
+
+- [1KP gene family phylogenies and ancient WGD inferences](https://doi.org/10.1093/gigascience/giaa004) (Li & Barker 2020, *GigaScience*)

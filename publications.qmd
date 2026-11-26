@@ -1,0 +1,139 @@
+---
+title: "Publications"
+description: "Peer-reviewed articles from the Li Lab and from Zheng Li's earlier work."
+---
+
+::: {.pub-legend}
+**Bold** = Zheng Li · [Underlined]{.trainee} = Li Lab trainee · \* = co-first or co-corresponding author  
+Full citation metrics: [Google Scholar](https://scholar.google.com/citations?user=IIbLJpsAAAAJ&hl=en) · ORCID: _[to add]_
+:::
+
+## 2024
+
+::: {.pub-list}
+[35]{.pub-num} Vasquez Y, **Z Li**, AZ Xue, GM Bennett. Chromosome-level genome assembly of the aster leafhopper (Macrosteles quadrilineatus) reveals the role of environment and microbial symbiosis in shaping pest insect genome evolution. Molecular Ecology Resources. 24 (3), e13919. [DOI](https://doi.org/10.1111/1755-0998.13919){.pub-doi}
+
+:::
+
+## 2023
+
+::: {.pub-list}
+[34]{.pub-num} **Li Z**, AZ Xue, GP Maeda, Y-Y Li, PD Nabity, NA Moran. Phylloxera and aphids show distinct features of genome evolution despite similar reproductive modes. Molecular Biology and Evolution. 40 (12), msad271. [DOI](https://doi.org/10.1093/molbev/msad271){.pub-doi}
+
+[33]{.pub-num} Yang LH, AJ Harris, F Wen, **Z Li**, C Feng, H-H Kong, M Kang. Phylogenomic analyses reveal an ancient allopolyploidization facilitated the explosive diversiﬁcation of core Didymocarpinae (Gesneriaceae). Systematic Biology, 72 (5), 1064-1083. [DOI](https://doi.org/10.1093/sysbio/syad029){.pub-doi}
+
+[32]{.pub-num} Hoang NV, et al. The Gynandropsis gynandra genome provides insights into whole-genome duplications and the evolution of C4 photosynthesis in Cleomaceae. The Plant Cell, 35 (5), 1334-1359. [DOI](https://doi.org/10.1093/plcell/koad018){.pub-doi}
+
+[31]{.pub-num} Huang Q, et al. Identification of sex chromosomes and primary sex ratio in the small hive beetle, a worldwide parasite of honey bees. GigaScience, 12, giad056. [DOI](https://doi.org/10.1093/gigascience/giad056){.pub-doi}
+
+:::
+
+## 2022
+
+::: {.pub-list}
+[30]{.pub-num} **Li Z**, Y-Y Li, AZ Xue, V Dang, VR Holmes, JS Johnston, JE Barrick, NA Moran. The genomic basis of evolutionary novelties in a leafhopper. Molecular Biology and Evolution, 39 (9), msac184. [DOI](https://doi.org/10.1093/molbev/msac184){.pub-doi}
+
+[29]{.pub-num} Marchant DB, et al. Dynamic genome evolution in a model fern. Nature Plants, 8, 1038–1051. [DOI](https://doi.org/10.1038/s41477-022-01226-7){.pub-doi}
+
+[28]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, Y Bai, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus wangshu sp. nov., a new Tiger Gecko species from Guangdong, China (Squamata: Eublepharidae). Zootaxa, 5188 (6), 544-558. [DOI](https://doi.org/10.11646/zootaxa.5188.6.3){.pub-doi}
+
+[27]{.pub-num} Wu S-Y, X-Y Zhu, Y-J Liu, GS de Miranda, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Sarax sinensis sp. nov., from Fujian, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5162 (4), 397-409. [DOI](https://doi.org/10.11646/zootaxa.5162.4.4){.pub-doi}
+
+[26]{.pub-num} Heckenhauer J, PB Frandsen, JS Sproul, **Z Li**, J Paule, AM Larracuente, PJ Maughan, MS Barker, JV Schneider, RJ Stewart, SU Pauls. Genome size evolution in the diverse insect order Trichoptera. GigaScience, 11, giac011. [DOI](https://doi.org/10.1093/gigascience/giac011){.pub-doi}
+
+[25]{.pub-num} Jarvis DE, PJ Maughan, J DeTemple, V Mosquera, **Z Li**, MS Barker, LA Johnson, CJ Whipple. Chromosome-scale genome assembly of Gilia yorkii (Polemoniaceae) facilitates genetic mapping of morphological traits in an inter-species cross. Genome Biology and Evolution, 14 (3), evac017. [DOI](https://doi.org/10.1093/gbe/evac017){.pub-doi}
+
+[24]{.pub-num} Lu R-S, Y Chen, X-Y Zhang, Y Feng, HP Comes, **Z Li**, Z-S Zheng, Y Yuan, L-Y Wang, Z-J Huang, Y Guo, J Chen, Y-X Qiu. Genome sequencing and transcriptome analyses provide insights into the origin and domestication of water caltrop. Plant Biotechnology Journal, 20, 761–776. [DOI](https://doi.org/10.1111/pbi.13758){.pub-doi}
+
+:::
+
+## 2021
+
+::: {.pub-list}
+[23]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, CR Reardon, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Weygoldtia hainanensis sp. nov., from Hainan, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5082 (1), 65-76. [DOI](https://doi.org/10.11646/zootaxa.5082.1.6){.pub-doi}
+
+[22]{.pub-num} Wickell D, L-Y Kuo, H-P Yang, AD Ashok, I Irisarri, A Dadras, S de Vries, J de Vries, Y-M Huang, **Z Li**, MS Barker, NT Hartwick, TP Michael, F-W Li. Underwater CAM photosynthesis elucidated by Isoetes genome. Nature Communications, 12 (6348), 1-13. [DOI](https://doi.org/10.1038/s41467-021-26644-7){.pub-doi}
+
+[21]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus chengzheng sp. nov., a new species of Leopard Gecko from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4996 (3), 540-554. [DOI](https://doi.org/10.11646/zootaxa.4996.3.8){.pub-doi}
+
+[20]{.pub-num} Liu Y-F\*, Wang B\*, Shu S-H\*, **Li Z**\*, et al. The Coptis chinensis genome and diversification of protoberberine-type alkaloids. Nature Communications, 12 (3276), 1-13. [DOI](https://doi.org/10.1038/s41467-021-23611-0){.pub-doi}
+
+[19]{.pub-num} **Li Z**, MTW McKibben, GS Finch, PD Blischak, BL Sutherland, MS Barker. Patterns and processes of diploidization in land plants. Annual Review of Plant Biology, 72, 387-410. [DOI](https://doi.org/10.1146/annurev-arplant-050718-100344){.pub-doi}
+
+[18]{.pub-num} Marx HE, SA Jorgensen, E Wisely, **Z Li**, KM Dlugosch, MS Barker. Progress towards plant community transcriptomics: pilot RNA-Seq data from 24 species of vascular plants at harvard forest. Applications in Plant Sciences, 9 (2), e11409. [DOI](https://doi.org/10.1002/aps3.11409){.pub-doi}
+
+:::
+
+## 2020
+
+::: {.pub-list}
+[17]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus gezhi sp. nov., a new gecko species from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4852 (2), 211-222. [DOI](https://doi.org/10.11646/zootaxa.4852.2.6){.pub-doi}
+
+[16]{.pub-num} Lv Q-D, Qiu J, **Z Li**, W-T Zhang, Q Wang, J Fang, J-J Pan, Z-D Chen, W-L Cheng, MS Barker, X-H Huang, X Wei, K-J Cheng The Chimonanthus salicifolius genome provides insight into magnoliid evolution and flavonoids biosynthesis. The Plant Journal, 103, 1910-1923. [DOI](https://doi.org/10.1111/tpj.14874){.pub-doi}
+
+[15]{.pub-num} Zhu X-Y, C-Z Shen, Y-F Liu, L Chen, **Z Li**\*, and Z-Q He\*. A new species of Goniurosaurus from Hainan Island, China based on molecular and morphological data (Squamata: Sauria: Eublepharidae). Zootaxa, 4772 (2), 349-360. [DOI](https://doi.org/10.11646/zootaxa.4772.2.6){.pub-doi}
+
+[14]{.pub-num} Li F-W, T Nishiyama, M Waller, E Frangedakis, J Keller, **Z Li**, et al. Anthoceros genomes illuminate the origin of land plants and the unique biology of hornworts. Nature Plants, 6, 259-272. [DOI](https://doi.org/10.1038/s41477-020-0618-2){.pub-doi}
+
+[13]{.pub-num} **Li Z**, MS Barker. Inferring putative ancient whole genome duplications in the 1000 Plants (1KP) initiative: access to gene family phylogenies and age distributions. GigaScience, 9 (2), giaa004. [DOI](https://doi.org/10.1093/gigascience/giaa004){.pub-doi}
+
+:::
+
+## 2019
+
+::: {.pub-list}
+[12]{.pub-num} One Thousand Plant Transcriptomes Initiative. A phylogenomic view of evolutionary complexity in green plants. Nature, 574, 679-685. [DOI](https://doi.org/10.1038/s41586-019-1693-2){.pub-doi}
+
+[11]{.pub-num} **Li Z**, GP Tiley, RJ Rundell, MS Barker. Reply to Nakatani and McLysaght: Analyzing deep duplication events. PNAS, 116 (6), 1819-1820. [DOI](https://doi.org/10.1073/pnas.1819227116){.pub-doi}
+
+:::
+
+## 2018
+
+::: {.pub-list}
+[10]{.pub-num} Li F-W, et al. Fern genomes elucidate land plant evolution and cyanobacterial symbioses. Nature Plants, 4 (7), 460-472. [DOI](https://doi.org/10.1038/s41477-018-0188-8){.pub-doi}
+
+[9]{.pub-num} **Li Z**\*, Tiley GP\*, S Galuska, CR Reardon, TI Kidder, RJ Rundell, MS Barker. Multiple large-scale gene and genome duplications during the evolution of hexapods. PNAS, 115 (18), 4713-4718. [DOI](https://doi.org/10.1073/pnas.1710791115){.pub-doi}
+
+[8]{.pub-num} Landis JB, DE Soltis, **Z Li**, HE Marx, MS Barker, DC Tank, and PS Soltis. Impact of whole-genome duplication events on diversification rates in angiosperms. American Journal of Botany, 105 (3), 348-363. [DOI](https://doi.org/10.1002/ajb2.1060){.pub-doi}
+
+:::
+
+## 2017
+
+::: {.pub-list}
+[7]{.pub-num} Mandáková T, **Z Li**, MS Barker, MA Lysak. Diverse genome organization following 13 independent mesopolyploid events in Brassicaceae contrasts with convergent patterns of gene retention. The Plant Journal, 91 (1), 3-21. [DOI](https://doi.org/10.1111/tpj.13553){.pub-doi}
+
+:::
+
+## 2016
+
+::: {.pub-list}
+[6]{.pub-num} Barker MS, **Z Li**, TI Kidder, CR Reardon, Z Lai, LO Oliveria, M Scascitelli and LH Rieseberg. Most Compositae (Asteraceae) are descendants of a paleohexaploid and all share a paleotetraploid ancestor with the Calyceraceae. American Journal of Botany, 103 (7), 1203-1211. [DOI](https://doi.org/10.3732/ajb.1600113){.pub-doi}
+
+:::
+
+## 2015
+
+::: {.pub-list}
+[5]{.pub-num} **Li Z**, AE Baniaga, EB Sessa, M Scascitelli, SW Graham, LH Rieseberg and MS BarkerEarly genome duplications in conifers and other seed plant. Science Advances, 1 (10), e1501084. [DOI](https://doi.org/10.1126/sciadv.1501084){.pub-doi}
+
+[4]{.pub-num} Barker MS, N Arrigo, AE Baniaga, **Z Li** and DA Levin. On the relative abundance of autopolyploids and allopolyploids. New Phytologist, 210, 391-398. [DOI](https://doi.org/10.1111/nph.13698){.pub-doi}
+
+:::
+
+## 2014
+
+::: {.pub-list}
+[3]{.pub-num} Rybczynski SM, **Z Li**, and RJ Hickey. Next generation botany: Adding plant biology to the curriculum. The Science Teacher, 81 (7), 53-59. [DOI](https://doi.org/10.2505/4/tst14_081_07_53){.pub-doi}
+
+:::
+
+## Book chapters
+
+::: {.pub-list}
+[2]{.pub-num} Vincent, M.A. and Z. Li. Ptelea (Rutaceae). In: Flora of North America Editorial Committee, eds. Flora of North America north of Mexico. Vol. 13. Magnoliophyta: Sapindales, Geraniales and Apiales. Oxford University Press, New York.
+
+[1]{.pub-num} **Li, Z.** and M.A. Vincent. Atropa Linnaeus (Solanaceae). In: Flora of North America Editorial Committee, eds. Flora of North America north of Mexico. Vol. 14. Magnoliophyta: Gentianaceae to Hydroleaceae. Oxford University Press, New York.
+
+:::

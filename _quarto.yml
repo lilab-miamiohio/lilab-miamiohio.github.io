@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!_src/"
+
+website:
+  title: "Li Lab"
+  description: "Genome evolution, chromosomal change and evolutionary innovation in insects and plants — Department of Biology, Miami University."
+  site-url: "https://example.org"   # TODO: replace with the final domain
+  favicon: images/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    title: "Li Lab"
+    logo: images/favicon.svg
+    right:
+      - href: research.qmd
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: publications.qmd
+        text: Publications
+      - href: news.qmd
+        text: News
+      - href: resources.qmd
+        text: Resources
+      - href: field.qmd
+        text: In the Field
+      - href: join.qmd
+        text: Join Us
+  page-footer:
+    left: "© 2026 Li Lab · Department of Biology · Miami University · Oxford, Ohio"
+    right:
+      - icon: envelope
+        href: mailto:liz7@miamioh.edu
+        aria-label: Email
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=IIbLJpsAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/   # TODO: lab GitHub organization
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    lightbox: true
+    smooth-scroll: true
+    link-external-newwindow: true

@@ -1,0 +1,15 @@
+::: {.news-item}
+[Fall 2025]{.date}
+
+First lab meeting of the 2025–26 academic year.
+:::
+::: {.news-item}
+[Summer 2025]{.date}
+
+Francesca Westendorf completed an NSF REU at the Donald Danforth Plant Science Center; Kenadie Glasgow was named an Undergraduate Summer Scholar.
+:::
+::: {.news-item}
+[Aug 2024]{.date}
+
+The Li Lab officially opened at Miami University!
+:::

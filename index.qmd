@@ -1,0 +1,57 @@
+---
+pagetitle: "Li Lab · Genome Evolution · Miami University"
+title-block-style: none
+---
+
+::: {.hero}
+::: {}
+# How do genomes change — and how do those changes create new traits and new species?
+
+[The Li Lab at Miami University studies genome evolution in insects and plants. We combine chromosome-scale genome assembly, comparative and phylogenomic analysis, and computational method development to understand chromosomal rearrangement, gene and genome duplication, and the origin of evolutionary novelties.]{.lede}
+
+::: {.btn-row}
+[Our research](research.qmd){.solid}
+[Join us](join.qmd)
+:::
+:::
+
+![Pearson Hall, home of the Li Lab at Miami University.](images/lab/lab-home.jpg){fig-alt="Pearson Hall, a red-brick building at Miami University, under a blue sky."}
+:::
+
+## Research at a glance
+
+::: {.card-grid}
+::: {.theme-card}
+### Chromosome evolution
+How and why insect karyotypes are reshuffled — from aphids and phylloxera to the wider Hemiptera.
+:::
+::: {.theme-card}
+### Evolutionary innovation
+The genomic origins of novel traits, such as the brochosome coatings of leafhoppers.
+:::
+::: {.theme-card}
+### Symbiosis & genomes
+How long-term partnerships with microbes shape host genomes and specialized cells.
+:::
+::: {.theme-card}
+### Gene & genome duplication
+Polyploidy, paralog retention and loss across plants and animals.
+:::
+:::
+
+[See all research themes →](research.qmd)
+
+## Latest news
+
+{{< include _news_latest.qmd >}}
+
+[All news →](news.qmd)
+
+## Principal Investigator
+
+**Zheng Li 李峥**, Assistant Professor of Biology and Director of the Willard Sherman Turrell Herbarium, Miami University.
+[People](people.qmd) · [Publications](publications.qmd) · [Email](mailto:liz7@miamioh.edu)
+
+::: {.todo}
+DRAFT: confirm the herbarium's official name and the funding acknowledgment line (e.g., "Our work is supported by NSF …") to add here.
+:::

@@ -1,0 +1,34 @@
+---
+title: "Join Us"
+description: "Opportunities for graduate students, undergraduates and postdocs in the Li Lab at Miami University."
+---
+
+We welcome curious, motivated people from all backgrounds. No prior programming experience is required — we train lab members in genomics, bioinformatics, and evolutionary analysis.
+
+## Graduate students (Ph.D. and M.S.)
+
+Students join through the [Department of Biology graduate program](https://miamioh.edu/cas/academics/departments/biology/) at Miami University. Graduate students are typically supported by teaching or research assistantships.
+
+**To inquire:** email Dr. Li with (1) a short description of your research interests and why the lab fits them, (2) your CV, and (3) any relevant research experience. Please contact us in early fall for admission the following year.
+
+::: {.todo}
+DRAFT: confirm the application deadline, link and current openings (e.g., "Recruiting 1 Ph.D. student for Fall 2027").
+:::
+
+## Undergraduates
+
+Miami undergraduates can join for research credit, through the Undergraduate Summer Scholars program, or as herbarium assistants. Lab undergraduates have gone on to programs such as NSF REUs. Email Dr. Li with your year, major, and what interests you.
+
+## Postdoctoral researchers
+
+We are happy to support applications for independent fellowships (e.g., NSF Postdoctoral Research Fellowships in Biology). Please get in touch to discuss ideas.
+
+## What to expect
+
+- Weekly lab meetings and one-on-one mentoring
+- Training in genome assembly, comparative genomics and high-performance computing
+- Support for conference travel and presenting your work
+
+::: {.todo}
+DRAFT: optionally add a link to a lab expectations/mentoring document.
+:::

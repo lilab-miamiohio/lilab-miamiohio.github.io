@@ -1,0 +1,42 @@
+---
+title: "Research"
+description: "We study how genome evolution — chromosomal rearrangement, duplication, and gene novelty — shapes phenotypic diversity in insects and plants."
+---
+
+Our research asks how changes in genome structure generate biological diversity. We work across insects and plants, pairing new chromosome-scale genomes with large comparative datasets and purpose-built computational methods.
+
+::: {.todo}
+DRAFT: each theme needs one representative figure (from a published paper or a lab photo) and a funding line. Keep unpublished results general until they are out.
+:::
+
+## 1. Chromosome evolution in insects
+
+Chromosomes are not static: fusions, fissions and translocations reshuffle genomes, sometimes rapidly. Aphids and their relatives, which have holocentric chromosomes, show some of the fastest rates of chromosomal rearrangement known in insects. We assemble chromosome-level genomes and compare hundreds of insect genomes to measure how fast, and in what ways, chromosomes change across the Hemiptera — and we build computational tools to reconstruct ancestral karyotypes in lineages where existing methods struggle.
+
+**Key papers:** Li et al. 2023 *Mol. Biol. Evol.* (phylloxera and aphid genomes); Vasquez, Li et al. 2024 *Mol. Ecol. Resour.*
+
+## 2. The genomic basis of evolutionary innovations
+
+Key innovations let lineages occupy new niches and diversify. Leafhoppers coat themselves with brochosomes — tiny, intricately structured particles secreted by specialized cells in the Malpighian tubules. Using a chromosome-level genome together with transcriptomics and proteomics of brochosome-producing tissues, we identified the genes that build brochosomes and showed that the trait arose through novel gene origin, tandem duplication, and horizontal gene transfer. We are now extending this work across leafhoppers and their relatives.
+
+**Key paper:** Li et al. 2022 *Mol. Biol. Evol.* (journal cover).
+
+![Brochosome research featured on the cover of *Molecular Biology and Evolution*.](images/research/mbe-cover-brochosome.jpg){width=240 fig-alt="Cover of Molecular Biology and Evolution volume 39 issue 10 featuring leafhopper brochosomes."}
+
+## 3. Symbiosis and genome evolution
+
+Many sap-feeding insects depend on bacterial symbionts housed in specialized cells (bacteriocytes). We use comparative genomics and transcriptomics to understand how these partnerships evolve repeatedly and how they shape host genomes, including in scale insects, aphids, and leafhoppers.
+
+## 4. Gene and genome duplication
+
+Gene and whole-genome duplications are major sources of genetic novelty. We study why some duplicate genes persist for hundreds of millions of years while others are lost quickly, and why polyploidy is common in plants but rare in animals — a contrast Dobzhansky called the biggest known difference between the evolutionary patterns of the two kingdoms.
+
+**Key papers:** Li et al. 2018 *PNAS* (genome duplications in hexapods); Li et al. 2021 *Annu. Rev. Plant Biol.*; Li et al. 2015 *Science Advances*.
+
+## 5. Plant genomics and the herbarium
+
+As director of Miami University's herbarium, Dr. Li connects natural-history collections with genomics. Current projects include the genomic basis of morphological traits in island plants and genome assemblies for plants of evolutionary interest.
+
+::: {.todo}
+DRAFT: confirm themes 3 and 5 wording and which projects can be named publicly.
+:::
