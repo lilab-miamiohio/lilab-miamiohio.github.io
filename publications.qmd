@@ -47,13 +47,19 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 ## 2022
 
 ::: {.pub-list}
-[30]{.pub-num} **Li Z**, Y-Y Li, AZ Xue, V Dang, VR Holmes, JS Johnston, JE Barrick, NA Moran. The genomic basis of evolutionary novelties in a leafhopper. Molecular Biology and Evolution, 39 (9), msac184. [DOI](https://doi.org/10.1093/molbev/msac184){.pub-doi}
+::: {.pub-entry}
+![](images/covers/mbe-2022-leafhopper.jpg){.pub-cover fig-alt="Molecular Biology and Evolution cover featuring this paper."} [30]{.pub-num} **Li Z**, Y-Y Li, AZ Xue, V Dang, VR Holmes, JS Johnston, JE Barrick, NA Moran. The genomic basis of evolutionary novelties in a leafhopper. Molecular Biology and Evolution, 39 (9), msac184. [DOI](https://doi.org/10.1093/molbev/msac184){.pub-doi}
+:::
 
 [29]{.pub-num} Marchant DB, et al. Dynamic genome evolution in a model fern. Nature Plants, 8, 1038–1051. [DOI](https://doi.org/10.1038/s41477-022-01226-7){.pub-doi}
 
-[28]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, Y Bai, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus wangshu sp. nov., a new Tiger Gecko species from Guangdong, China (Squamata: Eublepharidae). Zootaxa, 5188 (6), 544-558. [DOI](https://doi.org/10.11646/zootaxa.5188.6.3){.pub-doi}
+::: {.pub-entry}
+![](images/covers/zootaxa-2022-wangshu.jpg){.pub-cover fig-alt="Zootaxa cover featuring this paper."} [28]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, Y Bai, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus wangshu sp. nov., a new Tiger Gecko species from Guangdong, China (Squamata: Eublepharidae). Zootaxa, 5188 (6), 544-558. [DOI](https://doi.org/10.11646/zootaxa.5188.6.3){.pub-doi}
+:::
 
-[27]{.pub-num} Wu S-Y, X-Y Zhu, Y-J Liu, GS de Miranda, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Sarax sinensis sp. nov., from Fujian, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5162 (4), 397-409. [DOI](https://doi.org/10.11646/zootaxa.5162.4.4){.pub-doi}
+::: {.pub-entry}
+![](images/covers/zootaxa-2022-sarax.jpg){.pub-cover fig-alt="Zootaxa cover featuring this paper."} [27]{.pub-num} Wu S-Y, X-Y Zhu, Y-J Liu, GS de Miranda, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Sarax sinensis sp. nov., from Fujian, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5162 (4), 397-409. [DOI](https://doi.org/10.11646/zootaxa.5162.4.4){.pub-doi}
+:::
 
 [26]{.pub-num} Heckenhauer J, PB Frandsen, JS Sproul, **Z Li**, J Paule, AM Larracuente, PJ Maughan, MS Barker, JV Schneider, RJ Stewart, SU Pauls. Genome size evolution in the diverse insect order Trichoptera. GigaScience, 11, giac011. [DOI](https://doi.org/10.1093/gigascience/giac011){.pub-doi}
 
@@ -66,11 +72,15 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 ## 2021
 
 ::: {.pub-list}
-[23]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, CR Reardon, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Weygoldtia hainanensis sp. nov., from Hainan, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5082 (1), 65-76. [DOI](https://doi.org/10.11646/zootaxa.5082.1.6){.pub-doi}
+::: {.pub-entry}
+![](images/covers/zootaxa-2021-weygoldtia.jpg){.pub-cover fig-alt="Zootaxa cover featuring this paper."} [23]{.pub-num} Zhu X-Y, S-Y Wu, Y-J Liu, CR Reardon, C Román-palacios, **Z Li**\*, and Z-Q He\*. A new species of whip spider, Weygoldtia hainanensis sp. nov., from Hainan, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5082 (1), 65-76. [DOI](https://doi.org/10.11646/zootaxa.5082.1.6){.pub-doi}
+:::
 
 [22]{.pub-num} Wickell D, L-Y Kuo, H-P Yang, AD Ashok, I Irisarri, A Dadras, S de Vries, J de Vries, Y-M Huang, **Z Li**, MS Barker, NT Hartwick, TP Michael, F-W Li. Underwater CAM photosynthesis elucidated by Isoetes genome. Nature Communications, 12 (6348), 1-13. [DOI](https://doi.org/10.1038/s41467-021-26644-7){.pub-doi}
 
-[21]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus chengzheng sp. nov., a new species of Leopard Gecko from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4996 (3), 540-554. [DOI](https://doi.org/10.11646/zootaxa.4996.3.8){.pub-doi}
+::: {.pub-entry}
+![](images/covers/zootaxa-2021-chengzheng.jpg){.pub-cover fig-alt="Zootaxa cover featuring this paper."} [21]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus chengzheng sp. nov., a new species of Leopard Gecko from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4996 (3), 540-554. [DOI](https://doi.org/10.11646/zootaxa.4996.3.8){.pub-doi}
+:::
 
 [20]{.pub-num} Liu Y-F\*, Wang B\*, Shu S-H\*, **Li Z**\*, et al. The Coptis chinensis genome and diversification of protoberberine-type alkaloids. Nature Communications, 12 (3276), 1-13. [DOI](https://doi.org/10.1038/s41467-021-23611-0){.pub-doi}
 
@@ -83,7 +93,9 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 ## 2020
 
 ::: {.pub-list}
-[17]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus gezhi sp. nov., a new gecko species from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4852 (2), 211-222. [DOI](https://doi.org/10.11646/zootaxa.4852.2.6){.pub-doi}
+::: {.pub-entry}
+![](images/covers/zootaxa-2020-gezhi.jpg){.pub-cover fig-alt="Zootaxa cover featuring this paper."} [17]{.pub-num} Zhu X-Y, G-Y Chen, C Román-palacios, **Z Li**\*, and Z-Q He\*. Goniurosaurus gezhi sp. nov., a new gecko species from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4852 (2), 211-222. [DOI](https://doi.org/10.11646/zootaxa.4852.2.6){.pub-doi}
+:::
 
 [16]{.pub-num} Lv Q-D, Qiu J, **Z Li**, W-T Zhang, Q Wang, J Fang, J-J Pan, Z-D Chen, W-L Cheng, MS Barker, X-H Huang, X Wei, K-J Cheng The Chimonanthus salicifolius genome provides insight into magnoliid evolution and flavonoids biosynthesis. The Plant Journal, 103, 1910-1923. [DOI](https://doi.org/10.1111/tpj.14874){.pub-doi}
 
@@ -98,7 +110,9 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 ## 2019
 
 ::: {.pub-list}
-[12]{.pub-num} One Thousand Plant Transcriptomes Initiative. A phylogenomic view of evolutionary complexity in green plants. Nature, 574, 679-685. [DOI](https://doi.org/10.1038/s41586-019-1693-2){.pub-doi}
+::: {.pub-entry}
+![](images/covers/nature-2019-1kp.jpg){.pub-cover fig-alt="Nature cover featuring this paper."} [12]{.pub-num} One Thousand Plant Transcriptomes Initiative. A phylogenomic view of evolutionary complexity in green plants. Nature, 574, 679-685. [DOI](https://doi.org/10.1038/s41586-019-1693-2){.pub-doi}
+:::
 
 [11]{.pub-num} **Li Z**, GP Tiley, RJ Rundell, MS Barker. Reply to Nakatani and McLysaght: Analyzing deep duplication events. PNAS, 116 (6), 1819-1820. [DOI](https://doi.org/10.1073/pnas.1819227116){.pub-doi}
 
@@ -107,9 +121,13 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 ## 2018
 
 ::: {.pub-list}
-[10]{.pub-num} Li F-W, et al. Fern genomes elucidate land plant evolution and cyanobacterial symbioses. Nature Plants, 4 (7), 460-472. [DOI](https://doi.org/10.1038/s41477-018-0188-8){.pub-doi}
+::: {.pub-entry}
+![](images/covers/natureplants-2018-ferns.jpg){.pub-cover fig-alt="Nature Plants cover featuring this paper."} [10]{.pub-num} Li F-W, et al. Fern genomes elucidate land plant evolution and cyanobacterial symbioses. Nature Plants, 4 (7), 460-472. [DOI](https://doi.org/10.1038/s41477-018-0188-8){.pub-doi}
+:::
 
-[9]{.pub-num} **Li Z**\*, Tiley GP\*, S Galuska, CR Reardon, TI Kidder, RJ Rundell, MS Barker. Multiple large-scale gene and genome duplications during the evolution of hexapods. PNAS, 115 (18), 4713-4718. [DOI](https://doi.org/10.1073/pnas.1710791115){.pub-doi}
+::: {.pub-entry}
+![](images/covers/pnas-2018-insects.jpg){.pub-cover fig-alt="PNAS cover featuring this paper."} [9]{.pub-num} **Li Z**\*, Tiley GP\*, S Galuska, CR Reardon, TI Kidder, RJ Rundell, MS Barker. Multiple large-scale gene and genome duplications during the evolution of hexapods. PNAS, 115 (18), 4713-4718. [DOI](https://doi.org/10.1073/pnas.1710791115){.pub-doi}
+:::
 
 [8]{.pub-num} Landis JB, DE Soltis, **Z Li**, HE Marx, MS Barker, DC Tank, and PS Soltis. Impact of whole-genome duplication events on diversification rates in angiosperms. American Journal of Botany, 105 (3), 348-363. [DOI](https://doi.org/10.1002/ajb2.1060){.pub-doi}
 

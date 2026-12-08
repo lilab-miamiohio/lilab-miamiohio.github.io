@@ -24,15 +24,21 @@
   doi: 10.1093/gigascience/giad056
 - year: 2022
   citation: Li Z, Y-Y Li, AZ Xue, V Dang, VR Holmes, JS Johnston, JE Barrick, NA Moran. (2022) The genomic basis of evolutionary novelties in a leafhopper. Molecular Biology and Evolution, 39 (9), msac184.
+  cover: images/covers/mbe-2022-leafhopper.jpg
+  cover_alt: Molecular Biology and Evolution cover
   doi: 10.1093/molbev/msac184
 - year: 2022
   citation: Marchant DB, et al. (2022) Dynamic genome evolution in a model fern. Nature Plants, 8, 1038–1051.
   doi: 10.1038/s41477-022-01226-7
 - year: 2022
   citation: 'Zhu X-Y, S-Y Wu, Y-J Liu, Y Bai, C Román-palacios, Z Li*, and Z-Q He*. (2022) Goniurosaurus wangshu sp. nov., a new Tiger Gecko species from Guangdong, China (Squamata: Eublepharidae). Zootaxa, 5188 (6), 544-558.'
+  cover: images/covers/zootaxa-2022-wangshu.jpg
+  cover_alt: Zootaxa cover
   doi: 10.11646/zootaxa.5188.6.3
 - year: 2022
   citation: 'Wu S-Y, X-Y Zhu, Y-J Liu, GS de Miranda, C Román-palacios, Z Li*, and Z-Q He*. (2022) A new species of whip spider, Sarax sinensis sp. nov., from Fujian, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5162 (4), 397-409.'
+  cover: images/covers/zootaxa-2022-sarax.jpg
+  cover_alt: Zootaxa cover
   doi: 10.11646/zootaxa.5162.4.4
 - year: 2022
   citation: Heckenhauer J, PB Frandsen, JS Sproul, Z Li, J Paule, AM Larracuente, PJ Maughan, MS Barker, JV Schneider, RJ Stewart, SU Pauls. (2022) Genome size evolution in the diverse insect order Trichoptera. GigaScience, 11, giac011.
@@ -45,12 +51,16 @@
   doi: 10.1111/pbi.13758
 - year: 2021
   citation: 'Zhu X-Y, S-Y Wu, Y-J Liu, CR Reardon, C Román-palacios, Z Li*, and Z-Q He*. (2021) A new species of whip spider, Weygoldtia hainanensis sp. nov., from Hainan, China (Arachnida: Amblypygi: Charinidae). Zootaxa, 5082 (1), 65-76.'
+  cover: images/covers/zootaxa-2021-weygoldtia.jpg
+  cover_alt: Zootaxa cover
   doi: 10.11646/zootaxa.5082.1.6
 - year: 2021
   citation: Wickell D, L-Y Kuo, H-P Yang, AD Ashok, I Irisarri, A Dadras, S de Vries, J de Vries, Y-M Huang, Z Li, MS Barker, NT Hartwick, TP Michael, F-W Li. (2021) Underwater CAM photosynthesis elucidated by Isoetes genome. Nature Communications, 12 (6348), 1-13.
   doi: 10.1038/s41467-021-26644-7
 - year: 2021
   citation: 'Zhu X-Y, G-Y Chen, C Román-palacios, Z Li*, and Z-Q He*. (2021) Goniurosaurus chengzheng sp. nov., a new species of Leopard Gecko from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4996 (3), 540-554.'
+  cover: images/covers/zootaxa-2021-chengzheng.jpg
+  cover_alt: Zootaxa cover
   doi: 10.11646/zootaxa.4996.3.8
 - year: 2021
   citation: Liu Y-F*, Wang B*, Shu S-H*, Li Z*, et al. (2021) The Coptis chinensis genome and diversification of protoberberine-type alkaloids. Nature Communications, 12 (3276), 1-13.
@@ -63,6 +73,8 @@
   doi: 10.1002/aps3.11409
 - year: 2020
   citation: 'Zhu X-Y, G-Y Chen, C Román-palacios, Z Li*, and Z-Q He*. (2020) Goniurosaurus gezhi sp. nov., a new gecko species from Guangxi, China (Squamata: Eublepharidae). Zootaxa, 4852 (2), 211-222.'
+  cover: images/covers/zootaxa-2020-gezhi.jpg
+  cover_alt: Zootaxa cover
   doi: 10.11646/zootaxa.4852.2.6
 - year: 2020
   citation: Lv Q-D, Qiu J, Z Li, W-T Zhang, Q Wang, J Fang, J-J Pan, Z-D Chen, W-L Cheng, MS Barker, X-H Huang, X Wei, K-J Cheng (2020) The Chimonanthus salicifolius genome provides insight into magnoliid evolution and flavonoids biosynthesis. The Plant Journal, 103, 1910-1923.
@@ -78,15 +90,21 @@
   doi: 10.1093/gigascience/giaa004
 - year: 2019
   citation: One Thousand Plant Transcriptomes Initiative. (2019) A phylogenomic view of evolutionary complexity in green plants. Nature, 574, 679-685.
+  cover: images/covers/nature-2019-1kp.jpg
+  cover_alt: Nature cover
   doi: 10.1038/s41586-019-1693-2
 - year: 2019
   citation: 'Li Z, GP Tiley, RJ Rundell, MS Barker. (2019) Reply to Nakatani and McLysaght: Analyzing deep duplication events. PNAS, 116 (6), 1819-1820.'
   doi: 10.1073/pnas.1819227116
 - year: 2018
   citation: Li F-W, et al. (2018) Fern genomes elucidate land plant evolution and cyanobacterial symbioses. Nature Plants, 4 (7), 460-472.
+  cover: images/covers/natureplants-2018-ferns.jpg
+  cover_alt: Nature Plants cover
   doi: 10.1038/s41477-018-0188-8
 - year: 2018
   citation: Li Z*, Tiley GP*, S Galuska, CR Reardon, TI Kidder, RJ Rundell, MS Barker. (2018) Multiple large-scale gene and genome duplications during the evolution of hexapods. PNAS, 115 (18), 4713-4718.
+  cover: images/covers/pnas-2018-insects.jpg
+  cover_alt: PNAS cover
   doi: 10.1073/pnas.1710791115
 - year: 2018
   citation: Landis JB, DE Soltis, Z Li, HE Marx, MS Barker, DC Tank, and PS Soltis. (2018) Impact of whole-genome duplication events on diversification rates in angiosperms. American Journal of Botany, 105 (3), 348-363.

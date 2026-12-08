@@ -24,7 +24,12 @@ for year, group in itertools.groupby(pubs, key=lambda p: p.get("year") or "Book 
     for p in group:
         doi = f' [DOI](https://doi.org/{p["doi"]}){{.pub-doi}}' if p.get("doi") else ""
         tag = f' [{p["tag"]}]{{.pub-tag}}' if p.get("tag") else ""
-        lines.append(f"[{n}]{{.pub-num}} {fmt(p['citation'])}{doi}{tag}\n")
+        entry = f"[{n}]{{.pub-num}} {fmt(p['citation'])}{doi}{tag}"
+        if p.get("cover"):
+            alt = p.get("cover_alt", "Journal cover")
+            entry = (f"::: {{.pub-entry}}\n![]({p['cover']}){{.pub-cover fig-alt=\"{alt} featuring this paper.\"}} "
+                     f"{entry}\n:::")
+        lines.append(entry + "\n")
         n -= 1
     lines += [":::", ""]
 other_path = root / "_data/other_pubs.yml"
