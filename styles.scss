@@ -59,7 +59,10 @@ h2 { border-bottom: none; margin-top: 2.2rem; }
 .todo { display: none; } // draft notes hidden on the public site; remove this rule to show them while editing
 
 /* gallery */
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; }
+.gallery, .gallery > p { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin: 0; }
+.gallery > p { grid-column: 1 / -1; }
+.gallery a { display: block; }
+@media (max-width: 600px) { .gallery, .gallery > p { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
 
 // Journal covers beside featured papers
