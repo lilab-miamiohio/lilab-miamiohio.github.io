@@ -9,3 +9,7 @@ title: "Lab"
 ![](images/lab/lab-04.jpg){group="lab" fig-alt="Li Lab activity photo 4."}
 ![](images/lab/lab-05.jpg){group="lab" fig-alt="Li Lab activity photo 5."}
 :::
+
+::: {.photo-credit}
+All photos © Zheng Li. Please do not reuse without permission.
+:::
