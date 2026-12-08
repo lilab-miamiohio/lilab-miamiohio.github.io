@@ -16,7 +16,7 @@ lines = ["---", 'title: "Publications"',
          'description: "Peer-reviewed articles from the Li Lab and from Zheng Li\'s earlier work."', "---", "",
          "::: {.pub-legend}",
          "**Bold** = Zheng Li · [Underlined]{.trainee} = Li Lab trainee · \\* = co-first or co-corresponding author  ",
-         "Full citation metrics: [Google Scholar](https://scholar.google.com/citations?user=swxjYzsAAAAJ&hl=en) · ORCID: _[to add]_",
+         "Full citation metrics: [Google Scholar](https://scholar.google.com/citations?user=swxjYzsAAAAJ&hl=en)",
          ":::", ""]
 n = len(pubs)
 for year, group in itertools.groupby(pubs, key=lambda p: p.get("year") or "Book chapters"):
