@@ -90,6 +90,8 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 [Nora Duritsch]{.name}
 
 [Herbarium assistant and undergraduate researcher]{.role}
+
+[Educational use of the herbarium]{.topic}
 :::
 ::: {.person}
 ![](images/people/matthew-beichner.svg){fig-alt="Matthew Beichner (photo coming soon)."}
