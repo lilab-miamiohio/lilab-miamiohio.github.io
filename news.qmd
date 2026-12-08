@@ -7,14 +7,3 @@ DRAFT: add 2025–26 items (new papers, grants, talks, awards, new members). Aim
 :::
 
 {{< include _news_latest.qmd >}}
-
-::: {.news-item}
-[2024]{.date}
-
-Chromosome-level genome of the aster leafhopper published in *Molecular Ecology Resources* (Vasquez, Li et al.).
-:::
-::: {.news-item}
-[2023]{.date}
-
-Phylloxera and aphid genome comparison published in *Molecular Biology and Evolution* (Li et al.).
-:::

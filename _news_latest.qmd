@@ -1,4 +1,14 @@
 ::: {.news-item}
+[Fall 2026]{.date}
+
+We launched our new lab website, the one you are reading now!
+:::
+::: {.news-item}
+[Summer 2026]{.date}
+
+The lab completed fieldwork on Kauaʻi, Hawaiʻi, collecting members of the Hawaiian silversword alliance.
+:::
+::: {.news-item}
 [Fall 2025]{.date}
 
 First lab meeting of the 2025–26 academic year.

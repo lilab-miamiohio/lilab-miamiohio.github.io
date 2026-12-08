@@ -1,9 +1,9 @@
 ---
 title: "Herbarium"
-description: "The Li Lab is closely associated with Miami University's Willard Sherman Turrell Herbarium."
+description: "The Li Lab is closely associated with Miami University's **Willard Sherman Turrell Herbarium** (MU)."
 ---
 
-The herbarium's collections support our work linking natural-history specimens with genomics, as well as teaching and student research at Miami.
+The herbarium's collections support our work linking natural history specimens with genomics, as well as teaching and student research at Miami.
 
 For information about the collections, visits, and how to support the herbarium, please visit the herbarium's website:
 
