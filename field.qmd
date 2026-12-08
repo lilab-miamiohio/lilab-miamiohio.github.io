@@ -23,13 +23,3 @@ DRAFT: add species names and locations as captions (they show up in search resul
 ![](images/field/field-10.jpg){group="field" fig-alt="Field photo 10."}
 ![](images/field/field-11.jpg){group="field" fig-alt="Field photo 11."}
 :::
-
-## Lab life
-
-::: {.gallery}
-![](images/lab/lab-01.jpg){group="lab" fig-alt="Li Lab activity photo 1."}
-![](images/lab/lab-02.jpg){group="lab" fig-alt="Li Lab activity photo 2."}
-![](images/lab/lab-03.jpg){group="lab" fig-alt="Li Lab activity photo 3."}
-![](images/lab/lab-04.jpg){group="lab" fig-alt="Li Lab activity photo 4."}
-![](images/lab/lab-05.jpg){group="lab" fig-alt="Li Lab activity photo 5."}
-:::

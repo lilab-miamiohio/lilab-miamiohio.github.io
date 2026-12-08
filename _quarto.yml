@@ -26,6 +26,8 @@ website:
         text: News
       - href: herbarium.qmd
         text: Herbarium
+      - href: lab.qmd
+        text: Lab
       - href: field.qmd
         text: In the Field
       - href: join.qmd

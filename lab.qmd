@@ -1,0 +1,11 @@
+---
+title: "Lab"
+---
+
+::: {.gallery}
+![](images/lab/lab-01.jpg){group="lab" fig-alt="Li Lab activity photo 1."}
+![](images/lab/lab-02.jpg){group="lab" fig-alt="Li Lab activity photo 2."}
+![](images/lab/lab-03.jpg){group="lab" fig-alt="Li Lab activity photo 3."}
+![](images/lab/lab-04.jpg){group="lab" fig-alt="Li Lab activity photo 4."}
+![](images/lab/lab-05.jpg){group="lab" fig-alt="Li Lab activity photo 5."}
+:::
