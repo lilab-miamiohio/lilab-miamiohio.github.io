@@ -5,7 +5,23 @@ description: "Peer-reviewed articles from the Li Lab and from Zheng Li's earlier
 
 ::: {.pub-legend}
 **Bold** = Zheng Li · [Underlined]{.trainee} = Li Lab trainee · \* = co-first or co-corresponding author  
-Full citation metrics: [Google Scholar](https://scholar.google.com/citations?user=IIbLJpsAAAAJ&hl=en) · ORCID: _[to add]_
+Full citation metrics: [Google Scholar](https://scholar.google.com/citations?user=swxjYzsAAAAJ&hl=en) · ORCID: _[to add]_
+:::
+
+## 2026
+
+::: {.pub-list}
+[38]{.pub-num} Wang M, M Ye, K Cameron, **Z Li**, X Pan, Z Yang, P Li. Phylogenetic reconstruction and diversification patterns of Liliaceae: Insights into their evolutionary history. Plant Diversity. [DOI](https://doi.org/10.1016/j.pld.2026.10.020){.pub-doi}
+
+[37]{.pub-num} Yisilam G, Y-Z Gao, Z Wei, HP Comes, **Z Li**, P Li, X-M Tian. Phylogenomic conflict in Lycium (Solanaceae): Revealing the roles of hybridization, incomplete lineage sorting, and biogeographic history using nuclear and mitochondrial genomes. Plant Diversity, 48 (4), 747-765. [DOI](https://doi.org/10.1016/j.pld.2026.02.005){.pub-doi}
+
+:::
+
+## 2025
+
+::: {.pub-list}
+[36]{.pub-num} Lay CG, GR Burks, **Z Li**, JE Barrick, CM Schroeder, AS Karim, MC Jewett. Cell-free expression of soluble leafhopper proteins from brochosomes. ACS Synthetic Biology, 14 (3), 987-994. [DOI](https://doi.org/10.1021/acssynbio.4c00773){.pub-doi}
+
 :::
 
 ## 2024
