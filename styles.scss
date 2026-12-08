@@ -56,7 +56,7 @@ h2 { border-bottom: none; margin-top: 2.2rem; }
 .trainee { text-decoration: underline; text-underline-offset: 2px; }
 
 /* draft placeholders: delete once filled in */
-.todo { background: #fff4cc; border-left: 4px solid #e0a800; padding: .4rem .7rem; font-size: .9rem; border-radius: 4px; }
+.todo { display: none; } // draft notes hidden on the public site; remove this rule to show them while editing
 
 /* gallery */
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; }
