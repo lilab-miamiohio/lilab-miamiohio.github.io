@@ -1,0 +1,10 @@
+---
+title: "Herbarium"
+description: "The Li Lab is closely associated with Miami University's Willard Sherman Turrell Herbarium."
+---
+
+The Li Lab is closely associated with Miami University's **Willard Sherman Turrell Herbarium (MU)**, which Dr. Zheng Li directs. The herbarium's collections support our work linking natural-history specimens with genomics, as well as teaching and student research at Miami.
+
+For information about the collections, visits, and how to support the herbarium, please visit the herbarium's website:
+
+[Willard Sherman Turrell Herbarium, Miami University →](https://miamioh.edu/cas/centers-institutes/herbarium/index.html){.btn .btn-outline-primary target="_blank"}
