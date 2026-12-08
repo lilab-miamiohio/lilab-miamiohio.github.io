@@ -35,6 +35,15 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 [Chromosomal evolution in aphids]{.topic}
 :::
 ::: {.person}
+![](images/people/naimat-ullah.svg){fig-alt="Naimat Ullah (photo coming soon)."}
+
+[Naimat Ullah]{.name}
+
+[Ph.D. student]{.role}
+
+[Computational genomics in insects]{.topic}
+:::
+::: {.person}
 ![](images/people/sachithra-perera.jpg){fig-alt="Sachithra Perera."}
 
 [Sachithra Perera]{.name}
