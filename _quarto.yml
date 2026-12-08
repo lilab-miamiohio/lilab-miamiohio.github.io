@@ -24,8 +24,9 @@ website:
         text: Publications
       - href: news.qmd
         text: News
-      - href: resources.qmd
-        text: Resources
+      - href: https://miamioh.edu/cas/centers-institutes/herbarium/index.html
+        text: Herbarium
+        target: _blank
       - href: field.qmd
         text: In the Field
       - href: join.qmd

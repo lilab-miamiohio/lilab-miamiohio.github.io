@@ -35,7 +35,7 @@ Gene and whole-genome duplications are major sources of genetic novelty. We stud
 
 ## 5. Plant genomics and the herbarium
 
-As director of Miami University's herbarium, Dr. Li connects natural-history collections with genomics. Current projects include the genomic basis of morphological traits in island plants and genome assemblies for plants of evolutionary interest.
+As director of Miami University's [Willard Sherman Turrell Herbarium](https://miamioh.edu/cas/centers-institutes/herbarium/index.html), Dr. Li connects natural-history collections with genomics. Current projects include the genomic basis of morphological traits in island plants and genome assemblies for plants of evolutionary interest.
 
 ::: {.todo}
 DRAFT: confirm themes 3 and 5 wording and which projects can be named publicly.

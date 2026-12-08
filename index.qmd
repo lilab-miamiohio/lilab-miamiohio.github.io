@@ -49,7 +49,7 @@ Polyploidy, paralog retention and loss across plants and animals.
 
 ## Principal Investigator
 
-**Zheng Li 李峥**, Assistant Professor of Biology and Director of the Willard Sherman Turrell Herbarium, Miami University.
+**Zheng Li 李峥**, Assistant Professor of Biology and Director of the [Willard Sherman Turrell Herbarium](https://miamioh.edu/cas/centers-institutes/herbarium/index.html), Miami University.
 [People](people.qmd) · [Publications](publications.qmd) · [Email](mailto:liz7@miamioh.edu)
 
 ::: {.todo}
