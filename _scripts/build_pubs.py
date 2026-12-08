@@ -27,5 +27,14 @@ for year, group in itertools.groupby(pubs, key=lambda p: p.get("year") or "Book 
         lines.append(f"[{n}]{{.pub-num}} {fmt(p['citation'])}{doi}{tag}\n")
         n -= 1
     lines += [":::", ""]
+other_path = root / "_data/other_pubs.yml"
+other = yaml.safe_load(open(other_path, encoding="utf-8")) if other_path.exists() else []
+if other:
+    lines += ["## Preprints & other", "", '::: {.pub-list}']
+    for p in other:
+        doi = f' [DOI](https://doi.org/{p["doi"]}){{.pub-doi}}' if p.get("doi") else ""
+        tag = f' [{p["tag"]}]{{.pub-tag}}' if p.get("tag") else ""
+        lines.append(f"{fmt(p['citation'])}{doi}{tag}\n")
+    lines += [":::", ""]
 (root / "publications.qmd").write_text("\n".join(lines), encoding="utf-8")
 print("wrote publications.qmd")

@@ -153,3 +153,12 @@ Full citation metrics: [Google Scholar](https://scholar.google.com/citations?use
 [1]{.pub-num} **Li, Z.** and M.A. Vincent. Atropa Linnaeus (Solanaceae). In: Flora of North America Editorial Committee, eds. Flora of North America north of Mexico. Vol. 14. Magnoliophyta: Gentianaceae to Hydroleaceae. Oxford University Press, New York.
 
 :::
+
+## Preprints & other
+
+::: {.pub-list}
+**Li Z**, SP Kinosian, SH Zhan, MS Barker. Ancient polyploidy and low rate of chromosome loss explain the high chromosome numbers of homosporous ferns. bioRxiv preprint, 2024.09.23.614530. [DOI](https://doi.org/10.1101/2024.09.23.614530){.pub-doi} [Preprint]{.pub-tag}
+
+**Li Z**. Evolution by ancient gene and genome duplication in hexapods and land plants. Ph.D. dissertation, The University of Arizona. [Dissertation]{.pub-tag}
+
+:::

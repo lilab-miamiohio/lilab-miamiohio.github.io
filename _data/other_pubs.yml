@@ -1,0 +1,9 @@
+# Preprints and other outputs (not numbered with peer-reviewed articles).
+# Move a preprint into publications.yml once it is published in a journal.
+- year: 2024
+  citation: 'Li Z, SP Kinosian, SH Zhan, MS Barker. (2024) Ancient polyploidy and low rate of chromosome loss explain the high chromosome numbers of homosporous ferns. bioRxiv preprint, 2024.09.23.614530.'
+  doi: 10.1101/2024.09.23.614530
+  tag: Preprint
+- year: 2020
+  citation: 'Li Z. (2020) Evolution by ancient gene and genome duplication in hexapods and land plants. Ph.D. dissertation, The University of Arizona.'
+  tag: Dissertation
