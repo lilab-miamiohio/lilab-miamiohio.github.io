@@ -58,15 +58,6 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 [Herbarium curation and botany]{.topic}
 :::
 ::: {.person}
-![](images/people/francesca-westendorf.jpg){fig-alt="Francesca Westendorf."}
-
-[Francesca Westendorf]{.name}
-
-[Undergraduate researcher]{.role}
-
-[Bioinformatics and machine learning for plant traits · Undergraduate Summer Scholar 2024 · NSF REU, Donald Danforth Plant Science Center 2025]{.topic}
-:::
-::: {.person}
 ![](images/people/kenadie-glasgow.jpg){fig-alt="Kenadie Glasgow."}
 
 [Kenadie Glasgow]{.name}
@@ -75,12 +66,26 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 
 [Comparative genomics of scale insects · Undergraduate Summer Scholar 2025]{.topic}
 :::
+:::
+
+## Alumni
+
+::: {.card-grid}
+::: {.person}
+![](images/people/francesca-westendorf.jpg){fig-alt="Francesca Westendorf."}
+
+[Francesca Westendorf]{.name}
+
+[Former undergraduate researcher]{.role}
+
+[Bioinformatics and machine learning for plant traits · Undergraduate Summer Scholar 2024 · NSF REU, Donald Danforth Plant Science Center 2025]{.topic}
+:::
 ::: {.person}
 ![](images/people/gretchen-osmun.jpg){fig-alt="Gretchen Osmun."}
 
 [Gretchen Osmun]{.name}
 
-[Undergraduate researcher]{.role}
+[Former undergraduate researcher]{.role}
 
 [Genome evolution in aphids and other insects]{.topic}
 :::
@@ -89,13 +94,11 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 
 [Kidus Abebe]{.name}
 
-[Undergraduate researcher]{.role}
+[Former undergraduate researcher]{.role}
 
 [Data mining and statistics for molecular biology]{.topic}
 :::
 :::
-
-## Alumni
 
 ::: {.todo}
 DRAFT: list former members with their next position (e.g., "Name — B.S. 2025 → Ph.D. program, University X"). Evaluators look for trainee outcomes.
