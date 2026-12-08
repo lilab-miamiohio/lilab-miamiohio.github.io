@@ -85,7 +85,7 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 [*Erythronium* in the eastern United States]{.topic}
 :::
 ::: {.person}
-![](images/people/nora-duritsch.svg){fig-alt="Nora Duritsch (photo coming soon)."}
+![](images/people/nora-duritsch.jpg){fig-alt="Nora Duritsch."}
 
 [Nora Duritsch]{.name}
 
