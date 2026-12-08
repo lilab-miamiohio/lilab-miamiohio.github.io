@@ -111,43 +111,15 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 
 ## Alumni
 
-::: {.card-grid}
-::: {.person}
-![](images/people/meizhen-wang.svg){fig-alt="Meizhen Wang (photo coming soon)."}
-
-[[Meizhen Wang](https://www.researchgate.net/profile/Meizhen-Wang-wangmeizhen){target="_blank"}]{.name}
-
-[Former visiting scientist · Spring 2026]{.role}
-
-[Phylogeny and diversification of Liliaceae]{.topic}
-:::
-::: {.person}
-![](images/people/francesca-westendorf.jpg){fig-alt="Francesca Westendorf."}
-
-[Francesca Westendorf]{.name}
-
-[Former undergraduate researcher]{.role}
-
-[Bioinformatics and machine learning for plant traits · Undergraduate Summer Scholar 2024 · NSF REU, Donald Danforth Plant Science Center 2025]{.topic}
-:::
-::: {.person}
-![](images/people/kidus-abebe.png){fig-alt="Kidus Abebe."}
-
-[Kidus Abebe]{.name}
-
-[Former undergraduate researcher]{.role}
-
-[Data mining and statistics for molecular biology]{.topic}
-:::
-::: {.person}
-![](images/people/gretchen-osmun.jpg){fig-alt="Gretchen Osmun."}
-
-[Gretchen Osmun]{.name}
-
-[Former undergraduate researcher]{.role}
-
-[Insect genomics]{.topic}
-:::
+::: {.alumni-list}
+- **[Meizhen Wang](https://www.researchgate.net/profile/Meizhen-Wang-wangmeizhen){target="_blank"} (Ph.D.)**, Former visiting scientist, Spring 2026\
+  [Phylogeny and diversification of Liliaceae]{.topic}
+- **Francesca Westendorf**, Former undergraduate researcher\
+  [Bioinformatics and machine learning for plant traits · Undergraduate Summer Scholar 2024 · NSF REU, Donald Danforth Plant Science Center 2025]{.topic}
+- **Kidus Abebe**, Former undergraduate researcher\
+  [Data mining and statistics for molecular biology]{.topic}
+- **Gretchen Osmun**, Former undergraduate researcher\
+  [Insect genomics]{.topic}
 :::
 
 ::: {.todo}

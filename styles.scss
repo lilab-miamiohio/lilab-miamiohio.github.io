@@ -73,3 +73,8 @@ h2 { border-bottom: none; margin-top: 2.2rem; }
 @media (max-width: 600px) { .pub-entry img.pub-cover, .pub-entry .pub-cover img { width: 100px; } }
 
 .photo-credit { font-size: .8rem; color: #6c757d; margin-top: .8rem; }
+
+// Alumni: compact text list (no photos/cards)
+.alumni-list ul { list-style: none; padding-left: 0; }
+.alumni-list li { margin-bottom: .7rem; }
+.alumni-list .topic { color: #555; font-size: .9rem; }
