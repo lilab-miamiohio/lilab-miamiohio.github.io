@@ -35,7 +35,7 @@ DRAFT: add an updated CV at files/li_cv.pdf (the old site's CV is from 2022) and
 [Chromosomal evolution in aphids]{.topic}
 :::
 ::: {.person}
-![](images/people/naimat-ullah.svg){fig-alt="Naimat Ullah (photo coming soon)."}
+![](images/people/naimat-ullah.jpg){fig-alt="Naimat Ullah."}
 
 [Naimat Ullah]{.name}
 
