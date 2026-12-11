@@ -3,9 +3,20 @@ pagetitle: "Li Lab · Genome Evolution · Miami University"
 title-block-style: none
 ---
 
+```{=html}
+<div class="lab-lockup">
+  <img src="images/logo-leaf.svg" class="lockup-mark" alt="Li Lab logo: a leaf whose veins form a phylogenetic tree, with an aphid at one tip.">
+  <div>
+    <div class="lockup-name" role="heading" aria-level="1">Li Lab</div>
+    <p class="lockup-tag">Genome evolution · Insects &amp; plants</p>
+    <p class="lockup-dept">Department of Biology · Miami University</p>
+  </div>
+</div>
+```
+
 ::: {.hero}
 ::: {}
-# How do genomes change — and how do those changes create new traits and new species?
+[How do genomes change — and how do those changes create new traits and new species?]{.hero-question}
 
 [The Li Lab at Miami University studies genome evolution in insects and plants. We combine chromosome-scale genome assembly, comparative and phylogenomic analysis, and computational method development to understand chromosomal rearrangement, gene and genome duplication, and the origin of evolutionary novelties.]{.lede}
 
