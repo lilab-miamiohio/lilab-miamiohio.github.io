@@ -16,8 +16,6 @@ title-block-style: none
 
 ::: {.hero}
 ::: {}
-[How do genomes change — and how do those changes create new traits and new species?]{.hero-question}
-
 [The Li Lab at Miami University studies genome evolution in insects and plants. We combine chromosome-scale genome assembly, comparative and phylogenomic analysis, and computational method development to understand chromosomal rearrangement, gene and genome duplication, and the origin of evolutionary novelties.]{.lede}
 
 ::: {.btn-row}

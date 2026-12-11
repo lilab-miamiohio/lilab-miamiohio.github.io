@@ -1,9 +1,8 @@
 ---
 title: "Research"
-description: "We study how genome evolution — chromosomal rearrangement, duplication, and gene novelty — shapes phenotypic diversity in insects and plants."
 ---
 
-Our research asks how changes in genome structure generate biological diversity. We work across insects and plants, pairing new chromosome-scale genomes with large comparative datasets and purpose-built computational methods.
+[How do genomes change — and how do those changes create new traits and new species?]{.lead-question}
 
 ::: {.todo}
 DRAFT: each theme needs one representative figure (from a published paper or a lab photo) and a funding line. Keep unpublished results general until they are out.
