@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<rect width="1200" height="380" fill="#ffffff"/>
+<g transform="translate(50,40) scale(1.5)">
+<path d="M100,10 C168,42 182,120 100,190 C18,120 32,42 100,10Z" fill="#3f7d4e"/>
+<g transform="translate(5.0,0)" fill="none" stroke="#f7f5f3" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60,130 H82"/><path d="M60,130 V108"/><path d="M82,130 V44"/><path d="M98,98 H112"/><path d="M98,98 V30"/><path d="M112,98 V34"/><path d="M126,108 H140"/><path d="M126,108 V48"/><path d="M140,108 V74"/><path d="M105.0,132 H133.0"/><path d="M105.0,132 V98"/><path d="M133.0,132 V108"/><path d="M71.0,156 H119.0"/><path d="M71.0,156 V130"/><path d="M119.0,156 V132"/><path d="M95.0,156 V190"/></g>
+<g transform="translate(65.0,92) scale(.27)"><g fill="none" stroke="#f7f5f3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-18,-42 L-32,-58 L-36,-86 L-41,-92"/><path d="M-18,-42 L-32,-58 L-36,-86 L-41,-92" transform="scale(-1,1)"/>
+  <path d="M-28,-24 L-50,-30 L-60,4 L-65,9"/><path d="M-28,-24 L-50,-30 L-60,4 L-65,9" transform="scale(-1,1)"/>
+  <path d="M-33,16 L-50,28 L-55,70 L-60,76"/><path d="M-33,16 L-50,28 L-55,70 L-60,76" transform="scale(-1,1)"/>
+</g>
+<g fill="#f7f5f3" stroke="#f7f5f3" stroke-width="7" stroke-linejoin="round"><path d="M0,-62 C8,-62 13,-58 14,-52 C23,-48 28,-40 30,-30 C38,-14 40,10 38,26 C36,44 24,58 0,60 C-24,58 -36,44 -38,26 C-40,10 -38,-14 -30,-30 C-28,-40 -23,-48 -14,-52 C-13,-58 -8,-62 0,-62Z"/><path d="M-5,58 L0,72 L5,58Z"/></g>
+<g fill="none" stroke="#f7f5f3" stroke-width="19.0" stroke-linecap="round"><path d="M-22,44 L-35,64"/><path d="M-22,44 L-35,64" transform="scale(-1,1)"/></g>
+<g fill="none" stroke="#f7f5f3" stroke-width="11.5" stroke-linecap="round"><path d="M-8,-60 C-20,-58 -38,-44 -54,-20"/><path d="M-8,-60 C-20,-58 -38,-44 -54,-20" transform="scale(-1,1)"/></g><g fill="none" stroke="#b61e2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-18,-42 L-32,-58 L-36,-86 L-41,-92"/><path d="M-18,-42 L-32,-58 L-36,-86 L-41,-92" transform="scale(-1,1)"/>
+  <path d="M-28,-24 L-50,-30 L-60,4 L-65,9"/><path d="M-28,-24 L-50,-30 L-60,4 L-65,9" transform="scale(-1,1)"/>
+  <path d="M-33,16 L-50,28 L-55,70 L-60,76"/><path d="M-33,16 L-50,28 L-55,70 L-60,76" transform="scale(-1,1)"/>
+</g>
+<g fill="#b61e2e"  stroke-linejoin="round"><path d="M0,-62 C8,-62 13,-58 14,-52 C23,-48 28,-40 30,-30 C38,-14 40,10 38,26 C36,44 24,58 0,60 C-24,58 -36,44 -38,26 C-40,10 -38,-14 -30,-30 C-28,-40 -23,-48 -14,-52 C-13,-58 -8,-62 0,-62Z"/><path d="M-5,58 L0,72 L5,58Z"/></g>
+<g fill="none" stroke="#7a121d" stroke-width="12.0" stroke-linecap="round"><path d="M-22,44 L-35,64"/><path d="M-22,44 L-35,64" transform="scale(-1,1)"/></g>
+<g fill="none" stroke="#b61e2e" stroke-width="4.5" stroke-linecap="round"><path d="M-8,-60 C-20,-58 -38,-44 -54,-20"/><path d="M-8,-60 C-20,-58 -38,-44 -54,-20" transform="scale(-1,1)"/></g><g stroke="#f7f5f3" stroke-width="1.5" fill="none" opacity=".55" stroke-linecap="round"><path d="M-13,-50 Q0,-47 13,-50"/><path d="M-27,-32 Q0,-27 27,-32"/><path d="M-36,0 Q0,7 36,0"/><path d="M-34,30 Q0,37 34,30"/></g><circle cx="-10" cy="-54" r="2.6" fill="#7a121d"/><circle cx="10" cy="-54" r="2.6" fill="#7a121d"/></g></g>
+<text x="380" y="170" font-family="Georgia, 'DejaVu Serif', serif" font-size="110" font-weight="bold" fill="#22262a">Li Lab</text>
+<text x="384" y="226" font-family="'DejaVu Sans', Arial, sans-serif" font-size="26" letter-spacing="3" fill="#b61e2e">GENOME EVOLUTION · INSECTS &amp; PLANTS</text>
+<text x="384" y="268" font-family="'DejaVu Sans', Arial, sans-serif" font-size="23" fill="#6c757d">Department of Biology · Miami University</text></svg>

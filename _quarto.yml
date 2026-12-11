@@ -9,12 +9,12 @@ website:
   title: "Li Lab"
   description: "Genome evolution, chromosomal change and evolutionary innovation in insects and plants — Department of Biology, Miami University."
   site-url: "https://example.org"   # TODO: replace with the final domain
-  favicon: images/favicon.svg
+  favicon: images/favicon-leaf.svg
   open-graph: true
   page-navigation: false
   navbar:
     title: "Li Lab"
-    logo: images/favicon.svg
+    logo: images/logo-leaf.svg
     right:
       - href: research.qmd
         text: Research
